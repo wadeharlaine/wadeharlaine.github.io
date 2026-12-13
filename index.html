@@ -5,261 +5,310 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wade Harlaine - Poetry Portfolio</title>
     <style>
-        body { font-family: 'Georgia', serif; background-color: #1a1a2e; color: #e8e8e8; padding: 40px; line-height: 1.6; }
-        h1 { text-align: center; color: #fff; margin-bottom: 30px; font-size: 2em; }
-        .poem-container { max-width: 700px; margin: 0 auto 40px; padding: 25px; background-color: #16213e; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
-        .poem-title { font-size: 1.4em; color: #fff; margin-bottom: 15px; text-align: center; border-bottom: 2px solid #e94560; padding-bottom: 10px; }
-        .poem-body { white-space: pre-wrap; line-height: 1.8; font-size: 1.05em; }
-        .footer { text-align: center; margin-top: 50px; color: #888; font-size: 0.9em; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.8;
+            color: #e8e8e8;
+            background-color: #1a1a2e;
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header { text-align: center; padding: 3rem 0; border-bottom: 1px solid #4a4a6e; margin-bottom: 2rem; }
+        
+        h1 { font-size: 2.5rem; color: #ffffff; margin-bottom: 0.5rem; letter-spacing: 0.1em; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); }
+        
+        .subtitle { font-style: italic; color: #a8a8b5; font-size: 1rem; }
+
+        nav { text-align: center; margin-bottom: 3rem; }
+        
+        nav a {
+            display: inline-block;
+            text-decoration: none;
+            color: #e8e8e8;
+            margin: 0 1.5rem;
+            font-size: 0.9rem;
+            letter-spacing: 0.05em;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover { color: #6c5ce7; }
+
+        .poem-container { margin-bottom: 4rem; background-color: #16213e; padding: 2rem; border-radius: 8px; border: 1px solid #4a4a6e; }
+        
+        h2.poem-title { font-size: 1.8rem; color: #6c5ce7; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 1px solid #4a4a6e; }
+
+        .poem-content { font-size: 1.1rem; line-height: 2; color: #d0d0f0; }
+        
+        .poem-content p { margin-bottom: 0.8rem; }
+
+        footer { text-align: center; padding: 2rem 0; border-top: 1px solid #4a4a6e; margin-top: 3rem; color: #a8a8b5; font-size: 0.9rem; }
+        
+        @media (max-width: 600px) { body { padding: 1rem; } h1 { font-size: 2rem; } .poem-title { font-size: 1.5rem; } }
     </style>
 </head>
 <body>
-    <h1>Wade Harlaine - Poetry Portfolio</h1>
-    
-    <!-- Poem 1 -->
-    <div class="poem-container">
-        <div class="poem-title">Through The Green Valley</div>
-        <div class="poem-body">
-Through the green valley and past the crooked tree
-there lies a place of love and tranquility
-where food and water are in abundancy
-and children play happy free from tyranny.
+    <header>
+        <h1>Wade Harlaine</h1>
+        <p class="subtitle">Poet & Writer</p>
+    </header>
 
-Through the green valley and past the golden tree
-there is a place of art and wonder and glee
-where people sing and dance in jeu d' esprit
-and families are happy not refugees.
+    <nav>
+        <a href="#poems">Poems</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-Through the green valley and past the diamond tree
-there a place of beauty a land of the free
-where people live in a state of ecstasy
-and pain is vanquished there is no misery.
+    <main id="poems">
+        <!-- Poem 1 -->
+        <section class="poem-container" id="through-the-green-valley">
+            <h2 class="poem-title">Through The Green Valley</h2>
+            <div class="poem-content">
+                <p>Through the green valley and past the crooked tree<br>
+                there lies a place of love and tranquility<br>
+                where food and water are in abundancy<br>
+                and children play happy free from tyranny.</p>
 
-Through the green valley and past the godly tree
-There the kingdom of heaven 'grandiosity'
-</div>
-    </div>
+                <p>Through the green valley and past the golden tree<br>
+                there is a place of art and wonder and glee<br>
+                where people sing and dance in jeu d' esprit<br>
+                and families are happy not refugees.</p>
 
-    <!-- Poem 2 -->
-    <div class="poem-container">
-        <div class="poem-title">My Heart Is Like The Ocean</div>
-        <div class="poem-body">
-My heart is like the Ocean
-as it feverishly yearns for land
-a quest for true emotion
-held in an embracing hand.
+                <p>Through the green valley and past the diamond tree<br>
+                there a place of beauty a land of the free<br>
+                where people live in a state of ecstasy<br>
+                and pain is vanquished there is no misery.</p>
 
-My heart is like the Ocean
-At times calm and in tranquillity
-Then magnetic with compulsion
-Pulled towards its polarity.
+                <p>Through the green valley and past the godly tree<br>
+                There the kingdom of heaven 'grandiosity'</p>
+            </div>
+        </section>
 
-My heart is like the Ocean
-At the will of a higher power
-For love cannot be chosen
-But destined as bee to flower
-My heart is like the ocean
-Obdurate in its devotion.
-</div>
-    </div>
+        <!-- Poem 2 -->
+        <section class="poem-container" id="my-heart-is-like-the-ocean">
+            <h2 class="poem-title">My Heart Is Like The Ocean</h2>
+            <div class="poem-content">
+                <p>My heart is like the Ocean<br>
+                as it feverishly yearns for land<br>
+                a quest for true emotion<br>
+                held in an embracing hand.</p>
 
-    <!-- Poem 3 -->
-    <div class="poem-container">
-        <div class="poem-title">Bewildered</div>
-        <div class="poem-body">
-She sleeps beside me does not know
-my heart bleeds profusely a sickening glow
-and while she wakes I do caress
-knowing the heart loveless no less
+                <p>My heart is like the Ocean<br>
+                At times calm and in tranquillity<br>
+                Then magnetic with compulsion<br>
+                Pulled towards its polarity.</p>
 
-A tortured statue I have become
-her lack of love decants the rum
-strength I wish, hope to forget
-tears fall relentless I can't beget
+                <p>My heart is like the Ocean<br>
+                At the will of a higher power<br>
+                For love cannot be chosen<br>
+                But destined as bee to flower</p>
 
-She holds me dear alone a friend
-rosé amends, her lips she send
-such a delicate embrace is this reality
-or attempt to please misguided charity.
-</div>
-    </div>
+                <p>My heart is like the ocean<br>
+                Obdurate in its devotion.</p>
+            </div>
+        </section>
 
-    <!-- Poem 4 -->
-    <div class="poem-container">
-        <div class="poem-title">Escaping The Matrix</div>
-        <div class="poem-body">
-It is like a splinter in my very mind
-stabbing into the core of my existance
-the answer elusive and evasive does bind
-to a firery cave that chokes with persistence.
+        <!-- Poem 3 -->
+        <section class="poem-container" id="bewildered">
+            <h2 class="poem-title">Bewildered</h2>
+            <div class="poem-content">
+                <p>She sleeps beside me does not know<br>
+                my heart bleeds profusely a sickening glow<br>
+                and while she wakes I do caress<br>
+                knowing the heart loveless no less</p>
 
-To this state of bondage we must find a key
-no longer to be enslaved by elusions
-the red pill we must choose to swallow to see
-and forsake the red dress a mere delusion.
+                <p>A tortured statue I have become<br>
+                her lack of love decants the rum<br>
+                strength I wish, hope to forget<br>
+                tears fall relentless I can't beget</p>
 
-It is the desert of greed we must secede
-to awake from a world that covers the eyes
-and shatter corporate mirrors that impede
-that surround us with a matrixed web of lies.
+                <p>She holds me dear alone a friend<br>
+                rosé amends, her lips she send<br>
+                such a delicate embrace is this reality<br>
+                or attempt to please misguided charity.</p>
+            </div>
+        </section>
 
-To awaken is the glory of the infinite
-or stay in urged a slave of the corporate.
-</div>
-    </div>
+        <!-- Poem 4 -->
+        <section class="poem-container" id="escaping-the-matrix">
+            <h2 class="poem-title">Escaping The Matrix</h2>
+            <div class="poem-content">
+                <p>It is like a splinter in my very mind<br>
+                stabbing into the core of my existance<br>
+                the answer elusive and evasive does bind<br>
+                to a firery cave that chokes with persistence.</p>
 
-    <!-- Poem 5 -->
-    <div class="poem-container">
-        <div class="poem-title">Mortal Heart</div>
-        <div class="poem-body">
-I know you're with him now
-every thrust a dagger in my heart
-every kiss a lash tearing at my flesh
+                <p>To this state of bondage we must find a key<br>
+                no longer to be enslaved by elusions<br>
+                the red pill we must choose to swallow to see<br>
+                and forsake the red dress a mere delusion.</p>
 
-I see legs entwined locking bodies together,
-they are my medieval rack
-and rip me limb from limb.
+                <p>It is the desert of greed we must secede<br>
+                to awake from a world that covers the eyes<br>
+                shatter corporate mirrors that impede<br>
+                that surround us with a matrixed web of lies.</p>
 
-I see hot sweaty flesh
-pulsating to a chorus of ecstatic moans,
-it is my crown of thorns that sends
-a thousand splinters into my mind.
+                <p>To awaken is the glory of the infinite<br>
+                or stay in urged a slave of the corporate.</p>
+            </div>
+        </section>
 
-This is my reality,
-my penance for a crime unknown
-for a love not shown.
+        <!-- Poem 5 -->
+        <section class="poem-container" id="mortal-heart">
+            <h2 class="poem-title">Mortal Heart</h2>
+            <div class="poem-content">
+                <p>I know you're with him now<br>
+                every thrust a dagger in my heart<br>
+                every kiss a lash tearing at my flesh<br>
+                I see legs entwined locking bodies together,</p>
 
-This is the barb wire tight rope,
-I walk every single day.
+                <p>they are my medieval rack<br>
+                and rip me limb from limb.</p>
 
-This is my world of the real
-knowing you yearn for another.
+                <p>I see hot sweaty flesh<br>
+                pulsating to a chorus of ecstatic moans,<br>
+                it is my crown of thorns that sends<br>
+                a thousand splinters into my mind.</p>
 
-This is my acid bath of rejection.
-I'll drink it gladly,
-drown in the burn.
+                <p>This is my reality,<br>
+                my penance for a crime unknown<br>
+                for a love not shown.<br>
+                This is the barb wire tight rope,</p>
 
-What choice do I have
-for I am a mortal man
-with a mortal heart,
-that beats only for you
-</div>
-    </div>
+                <p>I walk every single day.<br>
+                This is my world of the real<br>
+                knowing you yearn for another.<br>
+                This is my acid bath of rejection.</p>
 
-    <!-- Poem 6 -->
-    <div class="poem-container">
-        <div class="poem-title">Flawless!</div>
-        <div class="poem-body">
-I think he loves you best
-No worldly grace compares
-Outshining every jewel in every chest
+                <p>I'll drink it gladly,<br>
+                drown in the burn.<br>
+                What choice do I have<br>
+                for I am a mortal man<br>
+                with a mortal heart,<br>
+                that beats only for you.</p>
+            </div>
+        </section>
 
-Your gaze ignites life's desires
-Even great redwoods bow at your prowess
-Cascading your beauty infinitely fires
-Defeated diamonds concede you are flawless!
+        <!-- Poem 6 -->
+        <section class="poem-container" id="flawless">
+            <h2 class="poem-title">Flawless!</h2>
+            <div class="poem-content">
+                <p>I think he loves you best<br>
+                No worldly grace compares<br>
+                Outshining every jewel in every chest<br>
+                Coveting all, mankind stills and stares</p>
 
-Every hand you exquisitely caress
-In each word you resonate bliss
-Mountains form to see more in duress
-Flowers weep but grow for you no less
+                <p>Your gaze ignites life's desires<br>
+                Even great redwoods bow at your prowess<br>
+                Cascading your beauty infinitely fires<br>
+                Defeated diamonds concede you are flawless!</p>
 
-Timelessly my pen will preserve
-Though your love I will never deserve.
-</div>
-    </div>
+                <p>Every hand you exquisitely caress<br>
+                In each word you resonate bliss<br>
+                Mountains form to see more in duress<br>
+                Flowers weep but grow for you no less</p>
 
-    <!-- Poem 7 -->
-    <div class="poem-container">
-        <div class="poem-title">I Cut To Feel No Pain</div>
-        <div class="poem-body">
-The duller the blade is sweeter
-For while this sacrificial flesh is slain
-It abates the yearn to meet her
+                <p>Timelessly my pen will preserve<br>
+                Though your love I will never deserve.</p>
+            </div>
+        </section>
 
-This vision I paint may sicken
-But loves thirst cannot be sated
-The reality of a heart stricken
-Is impassioned want is bated
+        <!-- Poem 7 -->
+        <section class="poem-container" id="i-cut-to-feel-no-pain">
+            <h2 class="poem-title">I Cut To Feel No Pain</h2>
+            <div class="poem-content">
+                <p>The duller the blade is sweeter<br>
+                For while this sacrificial flesh is slain<br>
+                It abates the yearn to meet her<br>
+                This vision I paint may sicken</p>
 
-I cut to feel no pain
-The blood, its loss, I trade it
-Though to the flesh the cost remain
-Its price I won't evade it
+                <p>But loves thirst cannot be sated<br>
+                The reality of a heart stricken<br>
+                Is impassioned want is bated<br>
+                I cut to feel no pain</p>
 
-This love I know is true
-and I cut to feel, for you.
-</div>
-    </div>
+                <p>The blood, its loss, I trade it<br>
+                Though to the flesh the cost remain<br>
+                Its price I won't evade it<br>
+                This love I know is true<br>
+                and I cut to feel, for you.</p>
+            </div>
+        </section>
 
-    <!-- Poem 8 -->
-    <div class="poem-container">
-        <div class="poem-title">My Helen Of Troy</div>
-        <div class="poem-body">
-Walking in a mystical elastic haze
-In a blanket of magical lambent light
-emoted by an element defying gaze
-enraptured as the moon in night.
+        <!-- Poem 8 -->
+        <section class="poem-container" id="my-helen-of-troy">
+            <h2 class="poem-title">My Helen Of Troy</h2>
+            <div class="poem-content">
+                <p>Walking in a mystical elastic haze<br>
+                In a blanket of magical lambent light<br>
+                emoted by an element defying gaze<br>
+                enraptured as the moon in night.</p>
 
-Transported to an out-worldly bliss
-immersed in a universe of flawless beauty
-a whirlwind of enchantment in every kiss
-a mind body and soul of pure divinity
+                <p>Transported to an out-worldly bliss<br>
+                immersed in a universe of flawless beauty<br>
+                a whirlwind of enchantment in every kiss<br>
+                a mind body and soul of pure divinity</p>
 
-A union more intense than Serengeti rain
-impassioned saturation of soul in soul
-gloriously uniting to a perfect insane
-It's preservation an effortless fanatic goal
-Gods lightning bolt of spiritual revelation
-I see his presence clear in your creation
-</div>
-    </div>
+                <p>A union more intense than Serengeti rain<br>
+                impassioned saturation of soul in soul<br>
+                gloriously uniting to a perfect insane<br>
+                It's preservation an effortless fanatic goal</p>
 
-    <!-- Poem 9 -->
-    <div class="poem-container">
-        <div class="poem-title">More Weight!</div>
-        <div class="poem-body">
-There is a long journey in this heart
-The distance a million miles back to the start
-and the weight I've carried for so long
-would break a man twice as strong
+                <p>Gods lightning bolt of spiritual revelation<br>
+                I see his presence clear in your creation</p>
+            </div>
+        </section>
 
-I know life is no fairytale or fantasy
-and if my path is to be full of negativity
-then in defiance I have this to say
-The road we take we may not choose
-but as long as we walk it we never lose
+        <!-- Poem 9 -->
+        <section class="poem-container" id="more-weight">
+            <h2 class="poem-title">More Weight!</h2>
+            <div class="poem-content">
+                <p>There is a long journey in this heart<br>
+                The distance a million miles back to the start<br>
+                and the weight I've carried for so long<br>
+                would break a man twice as strong</p>
 
-We take comfort in the happiness we give
-This is my vow, the way I live
-And to the misery I say, More Weight!
-</div>
-    </div>
+                <p>I know life is no fairytale or fantasy<br>
+                and if my path is to be full of negativity<br>
+                then in defiance I have this to say<br>
+                The road we take we may not choose<br>
+                but as long as we walk it we never lose</p>
 
-    <!-- Poem 10 -->
-    <div class="poem-container">
-        <div class="poem-title">Full Circle</div>
-        <div class="poem-body">
-For the time lock away religion, its verse often misunderstood
-And educate the people its intentions always good.
+                <p>We take comfort in the happiness we give<br>
+                This is my vow, the way I live<br>
+                And to the misery I say, More Weight!</p>
+            </div>
+        </section>
 
-Melt down all the weapons for wheelchairs, limbs for the lamed.
-Reassess the futility of war the loser always blamed.
+        <!-- Poem 10 -->
+        <section class="poem-container" id="full-circle">
+            <h2 class="poem-title">Full Circle</h2>
+            <div class="poem-content">
+                <p>For the time lock away religion, its verse often misunderstood<br>
+                And educate the people its intentions always good.</p>
 
-Wash away the narcissism in modern mankind's quest
-Shun a culture of paparazzi their talents, not impressed
-Be careful of conflict diamonds their sparkle bathed in blood
-With regards to a gift of affection they're simple not very good
+                <p>Melt down all the weapons for wheelchairs, limbs for the lamed.<br>
+                Reassess the futility of war the loser always blamed.</p>
 
-Spend more time with family, a careers a secondary success
-Materialism not a Child's priority what it needs is your caress
-Contemplate direction, the path taken to where you're stood
-Then back to old religion make your intentions always good.
-</div>
-    </div>
+                <p>Wash away the narcissism in modern mankind's quest<br>
+                Shun a culture of paparazzi their talents, not impressed</p>
 
-    <div class="footer">
-        © 2026 Wade Harlaine | All rights reserved<br>
-    </div>
+                <p>Be careful of conflict diamonds their sparkle bathed in blood<br>
+                With regards to a gift of affection they're simple not very good</p>
+
+                <p>Spend more time with family, a careers a secondary success<br>
+                Materialism not a Child's priority what it needs is your caress<br>
+                Contemplate direction, the path taken to where you're stood<br>
+                Then back to old religion make your intentions always good.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 Wade Harlaine. All rights reserved.</p>
+    </footer>
 </body>
 </html>
